@@ -1,0 +1,16 @@
+node_modules/
+dist/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+.vercel/
+*.local
+*.keystore
+*.jks
+.env*
+!.env.example
+.playwright-cli/
+output/
+*.tsbuildinfo
+public/fonts/
