@@ -1,3 +1,4 @@
+import catalog from './catalog.json';
 export type OccasionId = 'patient'|'graduation'|'wedding'|'baby'|'condolence'|'social';
 export type Occasion = {id:OccasionId; name:string; short:string; subtitle:string; icon:string; color:string; tint:string; phrases:string[]; avoid:string; tasks:string[]; hint:string};
 export const occasions:Occasion[] = [
@@ -15,8 +16,8 @@ export const palettes = [
 {id:'lavender',name:'ليلكي وكريمي',color:'#b4a1ca',colors:['#b8a6d3','#ece3d8','#899a7c'],mood:'لون هادي ومختلف',hex:'#baa0cf'},
 {id:'rose',name:'وردي داكن',color:'#b75b70',colors:['#b9516b','#dda0ab','#6e8867'],mood:'حضور واضح ولفتة شخصية',hex:'#b9506d'},
 ];
-export type Gift = {id:string; name:string; description:string; category:'flowers'|'gift'|'care'; budget:number; occasions:OccasionId[]; image:string; shop:string; url:string; palette:number};
-export const gifts:Gift[] = [
+export type Gift = {id:string; name:string; description:string; category:'flowers'|'gift'|'care'; budget:number; occasions:OccasionId[]; image:string; shop:string; url:string; palette:number;style?:string;flowers?:string[];tones?:string[];source?:boolean;sourceName?:string;checkedAt?:string;images?:string[]};
+const originalGifts:Gift[] = [
 {id:'soft',name:'بوكيه هدوء',description:'ورد كريمي ووردي، وكلمة من القلب.',category:'flowers',budget:150,occasions:['patient','wedding','baby','social'],image:'/images/bouquet.jpg',shop:'فلاورد',url:'https://floward.com/en-sa',palette:0},
 {id:'sun',name:'فرحة تستاهل',description:'أصفر وخوخي للاحتفال بخطوة جديدة.',category:'flowers',budget:200,occasions:['graduation','wedding','social'],image:'/images/yellow.jpg',shop:'Flower Palace',url:'https://flowerpalace.sa/en/gifts',palette:2},
 {id:'ivory',name:'لفتة بيضاء',description:'تنسيق بسيط، وتفاصيل قليلة تعني الكثير.',category:'flowers',budget:120,occasions:['patient','baby','social','wedding'],image:'/images/white.jpg',shop:'فلاورد',url:'https://floward.com/en-sa',palette:1},
@@ -26,7 +27,8 @@ export const gifts:Gift[] = [
 {id:'meal',name:'مساعدة من القلب',description:'وجبة للأهل أو قضاء حاجة، بعد التنسيق معهم.',category:'care',budget:60,occasions:['patient','baby','condolence'],image:'/images/meal.jpg',shop:'خيارات حولك',url:'https://www.google.com/maps/search/مطاعم/',palette:1},
 {id:'card',name:'كلمتك تكفي',description:'بطاقة بخطك، وحضور يسند من تحب.',category:'care',budget:0,occasions:['patient','graduation','wedding','baby','condolence','social'],image:'/images/card.jpg',shop:'بطاقة من رفيق',url:'',palette:0},
 ];
+export const gifts:Gift[] = [...(catalog as Gift[]),...originalGifts.filter(g=>g.category!=='flowers')];
 export const getOccasion=(id:OccasionId)=>occasions.find(o=>o.id===id)!;
 export type Plan={id:string;occasion:OccasionId;name:string;date:string;note:string;checked:number[];giftId?:string;done:boolean};
 export const currency=(n:number)=>n===0?'بدون تكلفة':`${n} ر.س`;
-export function recommend(id:OccasionId,budget:number){return gifts.filter(g=>g.occasions.includes(id)&&g.budget<=budget).sort((a,b)=>b.budget-a.budget);}
+export function recommend(id:OccasionId,budget:number,shape='all'){return gifts.filter(g=>g.occasions.includes(id)&&g.budget<=budget&&(shape==='all'||g.category!=='flowers'||g.style===shape)).sort((a,b)=>b.budget-a.budget);}

@@ -12,3 +12,6 @@
 
 Limitations: catalog inspiration, approximate budgets, external store discovery only; no purchase or merchant stock API. Data stays in browser/app local storage and is not synchronized. Browser cache deletion removes plans. Store publishing needs independent release signing and Play Console review. No claim of universal device compatibility or store approval.
 
+
+## 2.1.0 — 3 November 2026
+Expanded catalog: 69 unique source-linked flower records; exact arrangement, budget and source validation included in six passing domain tests. Mobile viewport 390x844: vase filter returned 20 matching products, no horizontal overflow and no image failure placeholders in the loaded catalog. Merchant photos are network resources and are not guaranteed offline. Production TypeScript/Vite build passed. 3D previews use sourced rose/vase assets and smooth procedural tulip/daisy geometry. Android debug build is a competition artifact, not a signed store release; no physical handset verification was performed for this update.

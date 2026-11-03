@@ -5,3 +5,11 @@ describe('occasion recommendations',()=>{
  it('respects budget and occasion',()=>{expect(recommend('baby',100).every(g=>g.budget<=100&&g.occasions.includes('baby'))).toBe(true);expect(recommend('condolence',500).some(g=>g.id==='sun')).toBe(false);});
  it('has complete content and HTTPS external shop links',()=>{for(const o of occasions){expect(o.phrases.length).toBeGreaterThanOrEqual(3);expect(o.tasks.length).toBe(5);}for(const g of gifts){expect(g.url===''||new URL(g.url).protocol==='https:').toBe(true);}});
 });
+
+// Sourced catalog filters should never silently substitute a different arrangement.
+import {catalogMatches,defaultFilters} from './CatalogFilters';
+describe('flower catalog',()=>{
+ it('offers sourced vase, bouquet, box and basket choices',()=>{for(const style of ['vase','bouquet','box','basket'])expect(gifts.some(g=>g.style===style&&g.source)).toBe(true);});
+ it('filters exact arrangement and selected price ceiling',()=>{const matches=gifts.filter(g=>catalogMatches(g,{...defaultFilters,shape:'vase',maxBudget:350}));expect(matches.length).toBeGreaterThan(0);expect(matches.every(g=>g.style==='vase'&&g.budget<=350)).toBe(true);});
+ it('has unique ids, source links and observation dates for merchant products',()=>{expect(new Set(gifts.map(g=>g.id)).size).toBe(gifts.length);for(const g of gifts.filter(g=>g.source)){expect(g.url.startsWith('https:')).toBe(true);expect(g.image.startsWith('https:')).toBe(true);expect(g.checkedAt).toBe('2026-11-03');}});
+});

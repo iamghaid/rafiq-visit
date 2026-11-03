@@ -1,8 +1,7 @@
-# Rafiq Visit 2.0.0
-- Arabic app experience with six occasions and Saudi Arabic phrases.
-- Budget-aware gift inspiration and independent shop discovery links.
-- Bundled CC0 3D rose model, rotation/zoom and five color palettes.
-- Personalized PNG greeting cards.
-- Local favorites, visit plans, notes and checklists; no sign-in or user backend.
-- Web app install support and offline assets after first successful load.
-- Android debug APK for local competition demonstrations, not a Play Store release. Native runtime features still require physical-device verification.
+# Rafiq Visit 2.1.0
+- 69 flower arrangements sourced from Flower Palace and FNP, with source product links and observed prices dated 3 November 2026.
+- Bouquet, vase, box, basket, gift set and bridal styles; flower, color, shop and budget filters.
+- Product photo galleries with neutral image failure states. Merchant images require internet; no live stock or price guarantee.
+- Occasion recommendations now accept a preferred arrangement shape.
+- 3D studio adds tulip/daisy previews and four containers. Previews are illustrative, not merchant product scans.
+- Six domain tests, production build and mobile browser checks. Android debug APK for local demonstrations; physical-device runtime remains unverified.

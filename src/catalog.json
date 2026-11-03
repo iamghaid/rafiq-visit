@@ -1,0 +1,2187 @@
+[
+  {
+    "id": "fp-pink-breeze",
+    "name": "نسمة وردية",
+    "sourceName": "نسمة وردية",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 549,
+    "occasions": [
+      "wedding",
+      "patient",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/pink-breeze-1.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/pink-breeze-1.webp",
+      "https://flowerpalace.sa/product-images/pink-breeze-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/pink-breeze",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "hydrangea",
+      "peony"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-riyadh-sun",
+    "name": "شمس الرياض",
+    "sourceName": "شمس الرياض",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 199,
+    "occasions": [
+      "social",
+      "graduation",
+      "patient"
+    ],
+    "image": "https://flowerpalace.sa/product-images/riyadh-sun.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/riyadh-sun.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/riyadh-sun",
+    "palette": 2,
+    "style": "vase",
+    "flowers": [
+      "seasonal",
+      "rose"
+    ],
+    "tones": [
+      "yellow"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-lily-serenity",
+    "name": "هدوء الليلي",
+    "sourceName": "هدوء الليلي",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 199,
+    "occasions": [
+      "patient",
+      "baby",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/lily-serenity-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/lily-serenity-0.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/lily-serenity",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "lily",
+      "rose"
+    ],
+    "tones": [
+      "white",
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-celebration",
+    "name": "احتفال",
+    "sourceName": "احتفال",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 249,
+    "occasions": [
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/celebration-1.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/celebration-1.webp",
+      "https://flowerpalace.sa/product-images/celebration-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/celebration",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "mixed",
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-morning-rose",
+    "name": "وردة الصباح",
+    "sourceName": "وردة الصباح",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 349,
+    "occasions": [
+      "social",
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/morning-rose-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/morning-rose-0.webp",
+      "https://flowerpalace.sa/product-images/morning-rose-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/morning-rose",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "pink",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-ruby",
+    "name": "ياقوت",
+    "sourceName": "ياقوت",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 299,
+    "occasions": [
+      "wedding",
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/ruby.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/ruby.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/ruby",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-joy",
+    "name": "فرح",
+    "sourceName": "فرح",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 499,
+    "occasions": [
+      "social",
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/joy-1.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/joy-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/joy",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-berry-veil-2",
+    "name": "فخامة التوت",
+    "sourceName": "فخامة التوت",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 549,
+    "occasions": [
+      "social",
+      "wedding",
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/berry-veil-2-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/berry-veil-2-0.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/berry-veil-2",
+    "palette": 3,
+    "style": "bouquet",
+    "flowers": [
+      "rose",
+      "spray rose"
+    ],
+    "tones": [
+      "pink",
+      "purple",
+      "red",
+      "white",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-dew-tapestry",
+    "name": "وشي الندى",
+    "sourceName": "وشي الندى",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 499,
+    "occasions": [
+      "social",
+      "wedding",
+      "graduation",
+      "patient"
+    ],
+    "image": "https://flowerpalace.sa/product-images/dew-tapestry-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/dew-tapestry-0.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/dew-tapestry",
+    "palette": 3,
+    "style": "vase",
+    "flowers": [
+      "rose",
+      "lily",
+      "carnation",
+      "chrysanthemum",
+      "mixed"
+    ],
+    "tones": [
+      "purple",
+      "pink",
+      "white",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-soft-peony",
+    "name": "همس الفاوانيا",
+    "sourceName": "همس الفاوانيا",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 599,
+    "occasions": [
+      "wedding",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/soft-peony.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/soft-peony.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/soft-peony",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "peony",
+      "hydrangea"
+    ],
+    "tones": [
+      "pink",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-desert-blush",
+    "name": "وهج الصحراء",
+    "sourceName": "وهج الصحراء",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 299,
+    "occasions": [
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/desert-blush.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/desert-blush.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/desert-blush",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "spray rose",
+      "carnation",
+      "ruscus"
+    ],
+    "tones": [
+      "pink",
+      "orange",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-white-harmony",
+    "name": "تناغم أبيض",
+    "sourceName": "تناغم أبيض",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 599,
+    "occasions": [
+      "graduation",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/white-harmony.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/white-harmony.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/white-harmony",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "lily",
+      "snapdragon",
+      "ruscus"
+    ],
+    "tones": [
+      "white",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-burgundy-grace",
+    "name": "أناقة العنابي",
+    "sourceName": "أناقة العنابي",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 249,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/burgundy-grace.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/burgundy-grace.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/burgundy-grace",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose",
+      "eucalyptus"
+    ],
+    "tones": [
+      "red",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-riyadh-rose",
+    "name": "ورود الرياض",
+    "sourceName": "ورود الرياض",
+    "description": "ورد مرتب داخل بوكس للإهداء.",
+    "category": "flowers",
+    "budget": 299,
+    "occasions": [
+      "wedding",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/riyadh-rose.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/riyadh-rose.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/riyadh-rose",
+    "palette": 4,
+    "style": "box",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-amber-terrace",
+    "name": "شرفة العنبر",
+    "sourceName": "شرفة العنبر",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 249,
+    "occasions": [
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/amber-terrace.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/amber-terrace.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/amber-terrace",
+    "palette": 2,
+    "style": "vase",
+    "flowers": [
+      "rose",
+      "chrysanthemum"
+    ],
+    "tones": [
+      "orange",
+      "yellow",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-spring-souk",
+    "name": "سوق الربيع",
+    "sourceName": "سوق الربيع",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 449,
+    "occasions": [
+      "social",
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/spring-souk.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/spring-souk.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/spring-souk",
+    "palette": 2,
+    "style": "vase",
+    "flowers": [
+      "tulip",
+      "delphinium",
+      "spray rose"
+    ],
+    "tones": [
+      "pink",
+      "purple",
+      "yellow",
+      "blue",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-olive-and-ivory",
+    "name": "زيتون وعاج",
+    "sourceName": "زيتون وعاج",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 799,
+    "occasions": [
+      "graduation",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/olive-and-ivory.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/olive-and-ivory.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/olive-and-ivory",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "orchid",
+      "eucalyptus",
+      "ruscus"
+    ],
+    "tones": [
+      "white",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-verde-minimal",
+    "name": "أخضر معاصر",
+    "sourceName": "أخضر معاصر",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 399,
+    "occasions": [
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/verde-minimal.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/verde-minimal.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/verde-minimal",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "hydrangea",
+      "eucalyptus",
+      "ruscus"
+    ],
+    "tones": [
+      "green",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-royal-grandeur",
+    "name": "ملكي",
+    "sourceName": "ملكي",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 1599,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/royal-grandeur-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/royal-grandeur-0.webp",
+      "https://flowerpalace.sa/product-images/royal-grandeur-1.webp",
+      "https://flowerpalace.sa/product-images/royal-grandeur-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/royal-grandeur",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-rose-cloud",
+    "name": "سحابة وردية",
+    "sourceName": "سحابة وردية",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 699,
+    "occasions": [
+      "wedding",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/rose-cloud-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/rose-cloud-0.webp",
+      "https://flowerpalace.sa/product-images/rose-cloud-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/rose-cloud",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-devotion",
+    "name": "عشق",
+    "sourceName": "عشق",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 899,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/devotion-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/devotion-0.webp",
+      "https://flowerpalace.sa/product-images/devotion-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/devotion",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-the-garden",
+    "name": "بستان",
+    "sourceName": "بستان",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 999,
+    "occasions": [
+      "wedding",
+      "social",
+      "graduation"
+    ],
+    "image": "https://flowerpalace.sa/product-images/the-garden-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/the-garden-0.webp",
+      "https://flowerpalace.sa/product-images/the-garden-1.webp",
+      "https://flowerpalace.sa/product-images/the-garden-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/the-garden",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "mixed",
+      "rose"
+    ],
+    "tones": [
+      "pink",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-heart-of-roses",
+    "name": "قلب من ورد",
+    "sourceName": "قلب من ورد",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 699,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/heart-of-roses-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/heart-of-roses-0.webp",
+      "https://flowerpalace.sa/product-images/heart-of-roses-1.webp",
+      "https://flowerpalace.sa/product-images/heart-of-roses-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/heart-of-roses",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-heartbeat",
+    "name": "نبض القلب",
+    "sourceName": "نبض القلب",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 599,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/heartbeat-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/heartbeat-0.webp",
+      "https://flowerpalace.sa/product-images/heartbeat-1.webp",
+      "https://flowerpalace.sa/product-images/heartbeat-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/heartbeat",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-lily-elegance",
+    "name": "أناقة الليلي",
+    "sourceName": "أناقة الليلي",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 549,
+    "occasions": [
+      "social",
+      "patient"
+    ],
+    "image": "https://flowerpalace.sa/product-images/lily-elegance.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/lily-elegance.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/lily-elegance",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "lily"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-white-tulip",
+    "name": "توليب أبيض",
+    "sourceName": "توليب أبيض",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 699,
+    "occasions": [
+      "patient",
+      "baby",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/white-tulip-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/white-tulip-0.webp",
+      "https://flowerpalace.sa/__l5e/assets-v1/ca383926-b992-48c1-a2fb-33d24d4403e3/fp-67-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/white-tulip",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "tulip"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-classic-red",
+    "name": "كلاسيك أحمر",
+    "sourceName": "كلاسيك أحمر",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 399,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/classic-red.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/classic-red.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/classic-red",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-ocean-blue",
+    "name": "زرقة البحر",
+    "sourceName": "زرقة البحر",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 549,
+    "occasions": [
+      "graduation",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/ocean-blue.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/ocean-blue.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/ocean-blue",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "hydrangea",
+      "rose"
+    ],
+    "tones": [
+      "blue",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-wildflower",
+    "name": "بريّة",
+    "sourceName": "بريّة",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 449,
+    "occasions": [
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/wildflower.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/wildflower.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/wildflower",
+    "palette": 3,
+    "style": "vase",
+    "flowers": [
+      "seasonal",
+      "mixed"
+    ],
+    "tones": [
+      "green",
+      "purple"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-crimson-night",
+    "name": "ليلة حمراء",
+    "sourceName": "ليلة حمراء",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 299,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/crimson-night-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/crimson-night-0.webp",
+      "https://flowerpalace.sa/product-images/crimson-night-1.webp",
+      "https://flowerpalace.sa/product-images/crimson-night-2.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/crimson-night",
+    "palette": 4,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-autumn-warmth",
+    "name": "دفء الخريف",
+    "sourceName": "دفء الخريف",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 449,
+    "occasions": [
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/autumn-warmth.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/autumn-warmth.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/autumn-warmth",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "seasonal",
+      "mixed"
+    ],
+    "tones": [
+      "orange",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-blush-gift",
+    "name": "هدية وردية",
+    "sourceName": "هدية وردية",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 249,
+    "occasions": [
+      "social",
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/blush-gift.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/blush-gift.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/blush-gift",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose",
+      "mixed"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-purity",
+    "name": "نقاء",
+    "sourceName": "نقاء",
+    "description": "تنسيق داخل فازة، مناسب للإهداء والعرض مباشرة.",
+    "category": "flowers",
+    "budget": 449,
+    "occasions": [
+      "patient",
+      "social"
+    ],
+    "image": "https://flowerpalace.sa/product-images/purity.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/purity.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/purity",
+    "palette": 1,
+    "style": "vase",
+    "flowers": [
+      "lily"
+    ],
+    "tones": [
+      "white",
+      "green"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-sky",
+    "name": "سماء",
+    "sourceName": "سماء",
+    "description": "باقة مغلّفة للإهداء، بتكوين وألوان موضّحة في صور المتجر.",
+    "category": "flowers",
+    "budget": 549,
+    "occasions": [
+      "graduation",
+      "baby"
+    ],
+    "image": "https://flowerpalace.sa/product-images/sky-0.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/sky-0.webp",
+      "https://flowerpalace.sa/product-images/sky-1.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/sky",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "mixed",
+      "rose"
+    ],
+    "tones": [
+      "blue",
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-orchid-bride",
+    "name": "أوركيد العروس",
+    "sourceName": "أوركيد العروس",
+    "description": "مسكة عروس، راجع المقاسات والتكوين لدى المتجر.",
+    "category": "flowers",
+    "budget": 2999,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/orchid-bride.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/orchid-bride.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/orchid-bride",
+    "palette": 1,
+    "style": "bridal",
+    "flowers": [
+      "orchid"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fp-pure-white",
+    "name": "بياض",
+    "sourceName": "بياض",
+    "description": "مسكة عروس، راجع المقاسات والتكوين لدى المتجر.",
+    "category": "flowers",
+    "budget": 799,
+    "occasions": [
+      "wedding"
+    ],
+    "image": "https://flowerpalace.sa/product-images/pure-white.webp",
+    "images": [
+      "https://flowerpalace.sa/product-images/pure-white.webp"
+    ],
+    "shop": "زهرة القصر",
+    "url": "https://flowerpalace.sa/en/product/pure-white",
+    "palette": 1,
+    "style": "bridal",
+    "flowers": [
+      "tulip",
+      "lily"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-bostani-pink-flower-box-flowers-n-chocolate",
+    "sourceName": "Bostani Rose Box Flower Vase - Flowers n Chocolate",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 229.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/480f0c13-3250-e509-e454-fbe7fd27fe88.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/480f0c13-3250-e509-e454-fbe7fd27fe88.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/93216910-ae07-7915-3a76-bc694533122a.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/de68617b-93d4-08a7-e24f-78c63886c7cd.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/bostani-pink-flower-box-flowers-n-chocolate",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-bostani-get-well-soon-chocolates-n-flowers",
+    "sourceName": "Bostani Get Well Soon Chocolates N Flowers",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 203.2,
+    "occasions": [
+      "patient",
+      "social"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/92e4b155-9abd-e395-6e9a-07e8fa780326.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/92e4b155-9abd-e395-6e9a-07e8fa780326.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/3840562f-14fe-6751-c6e3-0f9dba8274f8.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/cabcdd82-7bf4-3150-a814-29315dfe95d5.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/bostani-get-well-soon-chocolates-n-flowers",
+    "palette": 0,
+    "style": "gift-set",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-pink-chocolates-n-flower-tray",
+    "sourceName": "Pink Chocolates n Flower Tray",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 335.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/9c4841b1-9521-c957-b76d-6c6f36a5628a.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/9c4841b1-9521-c957-b76d-6c6f36a5628a.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/0aaed4c0-9dbe-9c18-579d-1c308f1cc49d.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/pink-chocolates-n-flower-tray",
+    "palette": 0,
+    "style": "gift-set",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-pink-roses-chocolate-birthday-bouquet-flowers-n-chocolates",
+    "sourceName": "Purple Roses & Chocolate Birthday Bouquet",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 259.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/d8f7668f-ebd2-7e85-1c18-46e0694f4dce.webp",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/d8f7668f-ebd2-7e85-1c18-46e0694f4dce.webp",
+      "https://static-assets-prod.fnp.qa/images/products/32f640c6-3d30-b5b8-7172-04923181b5f1.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/8c62cab9-6ed1-c9c9-dfe2-04332124db5d.webp"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/pink-roses-chocolate-birthday-bouquet-flowers-n-chocolates",
+    "palette": 3,
+    "style": "gift-set",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "purple"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-mixed-roses-and-chocolates-circular-frame",
+    "sourceName": "Elegant White Rose Ring n Patchi Chocolate",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 499.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/0f852b2d-f215-e486-cb7c-b2e278d79ffa.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/0f852b2d-f215-e486-cb7c-b2e278d79ffa.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/0c1d5feb-f6cd-2de2-daf3-1c63aa023d85.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/d3328aad-081d-7615-46de-bb3e0e364c6a.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/mixed-roses-and-chocolates-circular-frame",
+    "palette": 1,
+    "style": "gift-set",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-baby-girl-congratulations-chocolates-n-flower-vase",
+    "sourceName": "AANI & DANI Baby Girl Chocolates n Flower Vase",
+    "name": "فازة ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 669.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/1767cf71-f802-cf7c-7cff-9632aad9ffb1.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/1767cf71-f802-cf7c-7cff-9632aad9ffb1.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/1d005640-4d21-4025-162a-10de3921f795.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/2364b53c-26e7-2dd7-3e26-4c6a2db1f900.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/baby-girl-congratulations-chocolates-n-flower-vase",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-munikh-beethoven-chocolate-box-n-flower-bouquet",
+    "sourceName": "MUNIKH Beethoven Chocolate Box n Flower Bouquet",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 379.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/bb43e87b-5910-d7cf-f255-6add64dc505e.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/bb43e87b-5910-d7cf-f255-6add64dc505e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/ceef8b09-d565-74e7-4db9-4a39f7622d4e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/9de73555-46fc-0637-6f1d-fff50833c198.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/munikh-beethoven-chocolate-box-n-flower-bouquet",
+    "palette": 0,
+    "style": "box",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-purple-symphony-flower-n-chocolates",
+    "sourceName": "Purple Symphony Flower n Chocolates",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 535.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/ae5b4c83-5c9c-9c04-68fd-5bc2a1029bae.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/ae5b4c83-5c9c-9c04-68fd-5bc2a1029bae.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/b8a89e36-6ab2-b859-a3cf-f060a37a7364.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/purple-symphony-flower-n-chocolates",
+    "palette": 3,
+    "style": "gift-set",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "purple"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-bostani-birthday-chocolates-n-flowers",
+    "sourceName": "Bostani Birthday Chocolates N Flowers",
+    "name": "تنسيق ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 229.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/e4e4f6d7-b5bc-71f2-4688-c2657d4fdd89.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/e4e4f6d7-b5bc-71f2-4688-c2657d4fdd89.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/2c555e4c-6efa-e39a-0ba5-2ca1dd958023.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/6389ad2f-8080-97b1-168a-e94ed9ae57ce.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/bostani-birthday-chocolates-n-flowers",
+    "palette": 0,
+    "style": "gift-set",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-bostani-chocolate-leather-box-with-flower-vase-n-balloons",
+    "sourceName": "Bostani Chocolate Leather Box with Flower Vase n Balloons",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 399.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/184e2f03-e838-7dce-8582-ea7cc22dce63.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/184e2f03-e838-7dce-8582-ea7cc22dce63.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/c9245e79-cd6e-0a63-e89f-5da42486d819.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/12f7b394-6feb-2ede-02ca-3983e16ea54b.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/bostani-chocolate-leather-box-with-flower-vase-n-balloons",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-beautiful-roses-and-1000-sar-money-bouquet",
+    "sourceName": "Beautiful Roses and 1000 SAR Money Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1399.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/c4236315-8143-b031-9682-760ebb571d7e.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/c4236315-8143-b031-9682-760ebb571d7e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/9c6b5226-7c6c-eec4-bb00-fed8fc146238.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/f1f15f19-ceb1-b7f9-7435-9f913c29dba7.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/beautiful-roses-and-1000-sar-money-bouquet",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-best-wishes-flowers-and-money-box",
+    "sourceName": "Warm Wishes Flowers n Money Box",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1399.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/ccbea9b4-9fe6-5c6a-c1bd-2a3dab0bf73a.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/ccbea9b4-9fe6-5c6a-c1bd-2a3dab0bf73a.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/best-wishes-flowers-and-money-box",
+    "palette": 0,
+    "style": "box",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-flowers-and-money-best-wishes-arrangement",
+    "sourceName": "Flowers and Money Best Wishes Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 669.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/d5b1f06c-29b4-019d-61ea-aef98a913fec.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/d5b1f06c-29b4-019d-61ea-aef98a913fec.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/flowers-and-money-best-wishes-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-aster-flowers-and-1200-sar-money-arrangement",
+    "sourceName": "Aster Flowers and 1200 SAR Money Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1649.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/4f2a79a0-fdbc-bbb8-7b33-960895d81a3e.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/4f2a79a0-fdbc-bbb8-7b33-960895d81a3e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/33648bb6-8e06-9540-81a8-9650019f2940.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/aster-flowers-and-1200-sar-money-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-sar1800-and-artificial-flowers-arrangement",
+    "sourceName": "SAR1800 and Artificial Flowers Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1800.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/7af57f79-d03a-de36-ea71-58348f1f6cbf.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/7af57f79-d03a-de36-ea71-58348f1f6cbf.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/c8a6927c-f277-f568-0fc8-5ec922f5139e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/11250091-71da-baa8-0eef-7deeda6ea35a.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/sar1800-and-artificial-flowers-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-flowers-and-money-arrangement-sar2000",
+    "sourceName": "Flowers and Money Arrangement SAR2000",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 2000.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/d77fc16e-6d96-65ff-9518-975863d33b39.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/d77fc16e-6d96-65ff-9518-975863d33b39.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/d82a29ed-80ac-8d9c-fb7c-27b983b9358f.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/db8521ab-26fb-21d4-594a-2af262aa0caf.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/flowers-and-money-arrangement-sar2000",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-red-roses-rochers-and-sar500-money-arrangement",
+    "sourceName": "Red Roses Rochers and SAR500 Money Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 500.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/0b3d2432-608e-abe7-8469-d5eb3918c40c.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/0b3d2432-608e-abe7-8469-d5eb3918c40c.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/4c2b8f14-af8f-9b9a-8da5-d8be2b55e2cd.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/97fc64ef-9e2f-375e-54ce-fc2650bc8687.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/red-roses-rochers-and-sar500-money-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-artificial-flowers-and-1500-sar-money-arrangement",
+    "sourceName": "Artificial Flowers and 1500 SAR Money Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1999.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/dc527e3b-d08e-0b94-bca3-30d1db021354.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/dc527e3b-d08e-0b94-bca3-30d1db021354.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/5029ec35-f846-8970-4499-cff683612618.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/d781535d-38d2-00ae-f9ec-a670dd311683.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/artificial-flowers-and-1500-sar-money-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-congratulation-flowers-and-sar1800-money-arrangement",
+    "sourceName": "COngratulation Flowers and SAR1800 Money Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1800.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/c1bd9d4c-e07f-258e-2632-01e1f22efaf0.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/c1bd9d4c-e07f-258e-2632-01e1f22efaf0.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/6ce5c6d8-f5a2-4315-43a9-78b4324d9fb7.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/e9ef202d-b100-765a-dc0d-0f167fb6b298.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/congratulation-flowers-and-sar1800-money-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-pink-beauty-mix-flowers-grand-bouquet",
+    "sourceName": "Blush Bloom Pink Flower Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 395.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/944447d4-89b2-153a-d87a-8d1e3c8a1e15.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/944447d4-89b2-153a-d87a-8d1e3c8a1e15.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/6a2d4d49-3c73-6f26-3dfd-58641101312f.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/pink-beauty-mix-flowers-grand-bouquet",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-garden-grace-flower-bowl",
+    "sourceName": "Garden Grace Flower Bowl",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 102.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/e714455f-8ce9-4fa4-27e2-fd08fbc886f1.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/e714455f-8ce9-4fa4-27e2-fd08fbc886f1.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/7f5db7d0-daac-4f07-5b12-51867d152519.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/garden-grace-flower-bowl",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-sweet-darling-roses-bouquet",
+    "sourceName": "Sweet Darling 150 Red Rose Flower Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1499.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/ed9cfc75-449f-5a33-2b22-8a5fd6c9f1f1.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/ed9cfc75-449f-5a33-2b22-8a5fd6c9f1f1.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/22a86de4-442c-9b17-2675-6840139d1678.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/015077a9-36c5-2a75-fc90-cde9fab554ec.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/sweet-darling-roses-bouquet",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "red"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-beautiful-lilie-bouquet",
+    "sourceName": "White Lily Bouquet Gift Set",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 259.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/30afe709-ab13-b9e9-7f35-46eff527ff60.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/30afe709-ab13-b9e9-7f35-46eff527ff60.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/2dcdd0e9-cf00-93f8-1964-19beefa1c823.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/a5157545-c2dc-39f4-d8f7-c15f9b1d5aa6.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/beautiful-lilie-bouquet",
+    "palette": 1,
+    "style": "bouquet",
+    "flowers": [
+      "lily"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-painted-skies-tulip-bouquet",
+    "sourceName": "Painted Skies Tulip Flower Vase",
+    "name": "فازة ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 589.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/6e0826c3-c007-e24d-2d5a-ab3acdd00bd2.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/6e0826c3-c007-e24d-2d5a-ab3acdd00bd2.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/cf6469d7-8f62-822a-d51a-b99f476b921e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/8db9a84b-d1b1-0a29-41ae-b71268ccc345.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/painted-skies-tulip-bouquet",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "tulip"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-my-sweet-sensation-bouquet",
+    "sourceName": "Sweet Sensation Flower Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 179.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/cf904dff-63f4-d271-9b6d-22859e36af43.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/cf904dff-63f4-d271-9b6d-22859e36af43.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/2316c15f-c059-e469-1524-b5b27fe0d28e.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/f9f284d1-1d98-eb32-3a1b-dcfd3d60c579.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/my-sweet-sensation-bouquet",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-exquisite-pink-spray-roses-vase-arrangement",
+    "sourceName": "Exquisite Pink Spray Rose Vase",
+    "name": "فازة ورد مع هدية",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 429.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/10861729-3836-c7b9-71bd-fd752e5fa09b.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/10861729-3836-c7b9-71bd-fd752e5fa09b.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/a4e47b2e-b46f-bc48-b81e-1dcfdb0305ba.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/a205bffd-51ae-3420-7bf8-69c9ea6adf35.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/exquisite-pink-spray-roses-vase-arrangement",
+    "palette": 0,
+    "style": "vase",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "pink"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-ivory-whispers-flower-bouquet",
+    "sourceName": "Ivory Whispers Flower Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 279.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/aed68262-5286-9e9c-aba7-313052eb56f9.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/aed68262-5286-9e9c-aba7-313052eb56f9.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/c88ab790-d2e2-d671-0169-56e4e6840d8f.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/ivory-whispers-flower-bouquet",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "mixed"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-rose-and-chrysanthemum-ensemble-bouquet",
+    "sourceName": "Roses & Purple Chrysanthemums Bouquet",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 179.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/79426e82-e675-e912-1f60-feab45039556.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/79426e82-e675-e912-1f60-feab45039556.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/cf407f82-8ed1-09f8-076d-7c99824c06bd.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/4985bf9d-a1ab-3cfc-de07-e91db395d9b5.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/rose-and-chrysanthemum-ensemble-bouquet",
+    "palette": 3,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "purple"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-fontenay-paris-ladies-bracelet-with-heart-rose-box",
+    "sourceName": "Fontenay Paris Ladies Bracelet With Heart Rose Box",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 799.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/67452c91-1992-ec90-82d6-b465cd235a36.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/67452c91-1992-ec90-82d6-b465cd235a36.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/4590b41f-2307-eb37-cf9a-8b03bd21a488.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/3e48166a-d486-b4a3-86dc-f8d01964e366.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/fontenay-paris-ladies-bracelet-with-heart-rose-box",
+    "palette": 0,
+    "style": "box",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-luxury-titan-watch-with-white-rose-bouquet-gift-box",
+    "sourceName": "Luxurious Gift Box with Titan Watch and White Rose Bouquet",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 869.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/8c36691b-4823-fb14-40ab-b777009903a6.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/8c36691b-4823-fb14-40ab-b777009903a6.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/9819f332-fda1-797a-453b-e191c0b8f619.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/23df0fc4-db1d-96a8-8688-0c4b59cd36c0.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/luxury-titan-watch-with-white-rose-bouquet-gift-box",
+    "palette": 1,
+    "style": "box",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "white"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-fontenay-jewelry-set-with-love-roses-box",
+    "sourceName": "Fontenay Jewelry Set with Love Roses Box",
+    "name": "بوكس ورد وشوكولاتة",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1539.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/1a47f610-2711-5e5a-3325-0cbb913fdd35.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/1a47f610-2711-5e5a-3325-0cbb913fdd35.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/aa415f1d-f226-9bf2-7942-2e9edb9dc599.jpg",
+      "https://static-assets-prod.fnp.qa/images/products/20f9b35d-f560-af3e-b98a-3b7c28f564ca.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/fontenay-jewelry-set-with-love-roses-box",
+    "palette": 0,
+    "style": "box",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-jadore-dior-perfume-n-elegant-rose-arrangement",
+    "sourceName": "J'adore Eau de Parfum For Her With Elegant Rose Arrangement",
+    "name": "باقة ورد للإهداء",
+    "description": "تنسيق من كتالوج FNP، افتح المصدر لتفاصيل التكوين والتوفر.",
+    "category": "flowers",
+    "budget": 1055.0,
+    "occasions": [
+      "graduation",
+      "wedding",
+      "social",
+      "baby"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/ab7de8b2-3ecb-0808-ce16-2ee471eb3303.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/ab7de8b2-3ecb-0808-ce16-2ee471eb3303.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/jadore-dior-perfume-n-elegant-rose-arrangement",
+    "palette": 0,
+    "style": "bouquet",
+    "flowers": [
+      "rose"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  },
+  {
+    "id": "fnp-basket-gourmet",
+    "name": "سلة ورد وضيافة",
+    "sourceName": "Perfect Gourmet and Flowers Gift Basket",
+    "description": "سلة تجمع الورد وضيافة؛ افتح المتجر لمراجعة المكونات والتوفر.",
+    "category": "flowers",
+    "budget": 199.0,
+    "occasions": [
+      "social",
+      "graduation",
+      "wedding"
+    ],
+    "image": "https://static-assets-prod.fnp.qa/images/products/9b50fa35-9899-cd6b-ec2e-b5ac22809cb4.jpg",
+    "images": [
+      "https://static-assets-prod.fnp.qa/images/products/9b50fa35-9899-cd6b-ec2e-b5ac22809cb4.jpg"
+    ],
+    "shop": "FNP السعودية",
+    "url": "https://www.fnp.sa/en/gift/perfect-edible-and-flowers-gift-hamper",
+    "palette": 2,
+    "style": "basket",
+    "flowers": [
+      "rose",
+      "chrysanthemum"
+    ],
+    "tones": [
+      "mixed"
+    ],
+    "source": true,
+    "checkedAt": "2026-11-03",
+    "editorialOccasions": true
+  }
+]

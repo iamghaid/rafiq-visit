@@ -1,0 +1,13 @@
+import {arrangementStyles,flowerFamilies,toneOptions} from './flowers';
+import type {Gift} from './data';
+export type FlowerFilters={shape:string;flower:string;tone:string;shop:string;maxBudget:number};
+export const defaultFilters:FlowerFilters={shape:'all',flower:'all',tone:'all',shop:'all',maxBudget:2000};
+const normalize=(s:string)=>s.normalize('NFKD').replace(/[\u064B-\u065F]/g,'').replace(/[أإآ]/g,'ا').toLowerCase();
+export function catalogMatches(g:Gift,f:FlowerFilters,query='',category='all'){
+ const text=[g.name,g.description,g.sourceName,g.shop,arrangementStyles.find(x=>x.id===g.style)?.name,...(g.flowers||[]).map(k=>flowerFamilies.find(x=>x.id===k)?.name||k)].join(' ');
+ return (category==='all'||g.category===category)&&(!query||normalize(text).includes(normalize(query)))&&(f.shape==='all'||g.style===f.shape)&&(f.flower==='all'||(g.flowers||[]).some(k=>k===f.flower||(f.flower==='lily'&&k.includes('lily'))))&&(f.tone==='all'||(g.tones||[]).includes(f.tone))&&(f.shop==='all'||g.shop===f.shop)&&g.budget<=f.maxBudget;
+}
+export default function CatalogFilters({value,onChange,count,total}:{value:FlowerFilters;onChange:(v:FlowerFilters)=>void;count:number;total:number}){
+ const set=(key:keyof FlowerFilters,v:string|number)=>onChange({...value,[key]:v});
+ return <div className="flower-filters"><div className="filter-heading"><div><h3>اختَر شكل اللفتة</h3><p>باقة باليد، فازة للعرض، أو بوكس للإهداء؟</p></div><span>{count} من {total}</span></div><div className="shape-options">{arrangementStyles.map(s=><button key={s.id} className={value.shape===s.id?'active':''} onClick={()=>set('shape',s.id)}>{s.name}</button>)}</div>{value.shape!=='all'&&<p className="shape-hint">{arrangementStyles.find(s=>s.id===value.shape)?.note}</p>}<div className="filter-selects"><label>نوع الزهور<select value={value.flower} onChange={e=>set('flower',e.target.value)}><option value="all">كل الأنواع</option>{flowerFamilies.map(f=><option value={f.id} key={f.id}>{f.name}</option>)}</select></label><label>المتجر<select value={value.shop} onChange={e=>set('shop',e.target.value)}><option value="all">كل المتاجر</option><option>زهرة القصر</option><option>FNP السعودية</option></select></label><label>الميزانية حتى<select value={value.maxBudget} onChange={e=>set('maxBudget',+e.target.value)}>{[100,200,350,500,1000,2000,5000].map(n=><option key={n} value={n}>{n} ر.س</option>)}</select></label></div><div className="tone-options" aria-label="ألوان التنسيق">{toneOptions.map(t=><button key={t.id} className={value.tone===t.id?'active':''} onClick={()=>set('tone',t.id)}><i style={{background:t.color}}/>{t.name}</button>)}</div>{value.flower!=='all'&&<p className="shape-hint">{flowerFamilies.find(f=>f.id===value.flower)?.hint}</p>}</div>;
+}
