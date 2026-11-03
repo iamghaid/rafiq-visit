@@ -28,3 +28,11 @@ describe('bilingual card writing',()=>{
  it('creates a suitable draft for each occasion in Arabic and English with optional personal text',()=>{for(const lang of ['ar','en'] as const)for(const o of occasions){const g=writingGuides[lang][o.id];expect(g.why.length).toBeGreaterThan(30);expect(g.open).toHaveLength(2);expect(g.close).toHaveLength(2);const draft=composeCard(lang,o.id,1,'A personal memory',0);expect(draft).toContain(g.open[1]);expect(draft).toContain('A personal memory');expect(draft).toContain(g.close[0]);expect(composeCard(lang,o.id,0,'',0)).not.toContain('\n\n\n');}});
  it('defines portrait, square and landscape exports at usable resolution',()=>{expect(cardFormats.map(f=>[f.width,f.height])).toEqual([[1080,1350],[1080,1080],[1080,720]]);});
 });
+
+import {visitPhrases,visitStages,visitRules,situations} from './visitGuideData';
+import {mapsSearch} from './NearbyShops';
+describe('visit-centered guidance',()=>{
+ it('has 90 unique phrases and complete stage coverage for every occasion',()=>{expect(visitPhrases).toHaveLength(90);expect(new Set(visitPhrases.map(p=>p.id)).size).toBe(90);for(const o of occasions)for(const stage of visitStages)expect(visitPhrases.some(p=>p.occasion===o.id&&p.stage===stage.id)).toBe(true);});
+ it('pairs all 18 situations with a useful reply, an avoid example and explanation',()=>{for(const o of occasions){expect(situations[o.id]).toHaveLength(3);expect(visitRules[o.id].do.length).toBeGreaterThanOrEqual(3);for(const s of situations[o.id]){expect(s.reply.length).toBeGreaterThan(20);expect(s.avoid).not.toBe(s.reply);expect(s.reason.length).toBeGreaterThan(15);}}});
+ it('searches the chosen city and occasion need without claiming geolocation',()=>{const url=new URL(mapsSearch('جدة','مستلزمات مواليد'));expect(url.hostname).toBe('www.google.com');expect(url.searchParams.get('query')).toContain('جدة');expect(url.searchParams.get('query')).toContain('مستلزمات مواليد');});
+});

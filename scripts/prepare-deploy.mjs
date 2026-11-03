@@ -1,0 +1,10 @@
+import {mkdir,cp,writeFile,readFile,readdir} from 'node:fs/promises';
+const target='output/deploy-v3';
+await mkdir(target,{recursive:true});
+await cp('dist',target,{recursive:true,force:true});
+await mkdir(`${target}/api`,{recursive:true});await cp('api/assistant.mjs',`${target}/api/assistant.mjs`);
+const config=JSON.parse(await readFile('vercel.json','utf8'));
+config.framework=null;config.buildCommand='';config.installCommand='';config.outputDirectory='.';config.functions={'api/assistant.mjs':{maxDuration:30}};
+await writeFile(`${target}/vercel.json`,JSON.stringify(config,null,2));
+await writeFile(`${target}/package.json`,JSON.stringify({name:'rafiq-visit-deployment',version:'3.0.0',private:true,type:'module',engines:{node:'22.x'}}));
+console.log('Prepared static app plus server API at '+target);
