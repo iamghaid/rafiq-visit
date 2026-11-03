@@ -15,3 +15,8 @@ Additional original CC0 GLB models from Innerscene:
 - https://www.innerscene.com/tools/library/3d-parts/low-poly-nature-daisy-flower-39f38f96
 - https://www.innerscene.com/tools/library/3d-parts/stem-cylinder-vase-c9150b58
 New wrappers, box and basket previews are geometric arrangement containers made in code; they are not scans of merchant products. Tulip and daisy low-poly assets were evaluated as references; the final smooth tulip and daisy previews use procedural geometry. Merchant photos remain the reference for actual product appearance.
+
+## 2.2.0 preview design
+The seven flower previews are now entirely procedural geometry. Compact head placement, shorter stems, collar foliage and opaque raised containers replace imported long-stem arrangements. These are illustrative previews, not scanned merchant products. Original Innerscene assets are retained for attribution/history but are not used by the current scene.
+Eight greeting card themes are drawn locally using Canvas. The preview is generated from the same rendering function as the downloaded PNG. All phrase copy and occasion planning suggestions are editorial content written for this app.
+Inspiration for newborn gift categories: https://www.fnp.sa/en/gifts/new-born . The app links to that independent category and does not claim stock, delivery or partnership.

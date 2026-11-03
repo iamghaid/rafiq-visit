@@ -1,40 +1,38 @@
-import {Suspense,useMemo,Component,useEffect} from 'react';
+import {Suspense,useMemo,useEffect,Component} from 'react';
 import type {ReactNode} from 'react';
 import {Canvas} from '@react-three/fiber';
-import {Center,OrbitControls,ContactShadows,useGLTF} from '@react-three/drei';
-import {Mesh,MeshStandardMaterial,Color,Group,BufferGeometry,Material,Box3,Vector3,DoubleSide} from 'three';
-import {ParametricGeometry} from 'three/examples/jsm/geometries/ParametricGeometry.js';
+import {Center,OrbitControls,ContactShadows} from '@react-three/drei';
+import {DoubleSide,Vector3,Matrix4,Quaternion,Euler,SphereGeometry} from 'three';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-export type FlowerKind='rose'|'tulip'|'daisy';
+import {ParametricGeometry} from 'three/examples/jsm/geometries/ParametricGeometry.js';
+export type FlowerKind='rose'|'spray-rose'|'lily'|'chrysanthemum'|'babys-breath'|'tulip'|'daisy';
 export type ContainerKind='vase'|'bouquet'|'box'|'basket';
-function Arrangement({color,kind,container}:{color:string;kind:FlowerKind;container:ContainerKind}){
- const {scene}=useGLTF('/models/rose-bouquet.glb');
- const {scene:vase}=useGLTF('/models/ceramic-vase.glb');
- const model=useMemo(()=>{
-  scene.updateMatrixWorld(true);const batches=new Map<string,{material:Material;geometries:BufferGeometry[]}>();
-  scene.traverse(o=>{if(o instanceof Mesh&&!Array.isArray(o.material)){
-   const source=o.material as MeshStandardMaterial;if(source.name.includes('glazing'))return;
-   if(!batches.has(source.name)){const m=source.clone();if(/rose red|kit red|kit white/i.test(source.name)){m.vertexColors=false;m.map=null;m.color=new Color(color);m.roughness=.65;}batches.set(source.name,{material:m,geometries:[]});}
-   batches.get(source.name)!.geometries.push(o.geometry.clone().applyMatrix4(o.matrixWorld));
-  }});
-  const base=new Group();for(const b of batches.values()){const geo=mergeGeometries(b.geometries,false);b.geometries.forEach(g=>g.dispose());if(geo){const m=new Mesh(geo,b.material);m.castShadow=true;m.receiveShadow=true;base.add(m);}}
-  const bounds=new Box3().setFromObject(base),size=bounds.getSize(new Vector3()),center=bounds.getCenter(new Vector3());
-  base.position.set(-center.x,-bounds.min.y,-center.z);const normalized=new Group();normalized.add(base);normalized.scale.setScalar(2.6/size.y);
-  const group=new Group(),count=kind==='rose'?3:0;
-  for(let i=0;i<count;i++){const stem=normalized.clone(true),angle=i/count*Math.PI*2;stem.rotation.y=angle;const r=i===0?0:kind==='rose'?.16:.28;stem.position.set(Math.cos(angle)*r,(i%3)*.035,Math.sin(angle)*r);if(kind!=='rose')stem.scale.multiplyScalar(.86+(i%3)*.06);group.add(stem);}
-  if(container==='vase'){const v=vase.clone(true);const box=new Box3().setFromObject(v),sz=box.getSize(new Vector3()),c=box.getCenter(new Vector3());v.position.set(-c.x,-box.min.y,-c.z);const holder=new Group();holder.add(v);holder.scale.setScalar(1.07/sz.y);group.add(holder);}
-  return group;
- },[scene,vase,color,kind,container]);
- useEffect(()=>()=>{const seen=new Set();model.traverse(o=>{if(o instanceof Mesh&&!seen.has(o.geometry)){seen.add(o.geometry);if(!o.material.name?.includes('ceramic')){o.geometry.dispose();(o.material as Material).dispose();}}});},[model]);
- return <Center><group><primitive object={model}/>{kind!=='rose'&&<SoftFlowers kind={kind} color={color}/>}{container==='bouquet'&&<group><mesh position={[0,.63,0]} rotation={[0,0,Math.PI]}><coneGeometry args={[.61,1.26,48,1,true]}/><meshStandardMaterial color="#e4d1bc" side={DoubleSide} roughness={.9}/></mesh><mesh position={[0,.39,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.2,.04,8,40]}/><meshStandardMaterial color={color}/></mesh></group>}{container==='box'&&<group><mesh position={[0,.43,0]}><cylinderGeometry args={[.59,.56,.86,48]}/><meshStandardMaterial color="#e8d3d9" roughness={.8}/></mesh><mesh position={[0,.73,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.598,.022,8,48]}/><meshStandardMaterial color="#bc9971" metalness={.3} roughness={.5}/></mesh></group>}{container==='basket'&&<group><mesh position={[0,.38,0]}><cylinderGeometry args={[.64,.49,.76,48]}/><meshStandardMaterial color="#b18b5a" roughness={1}/></mesh>{[.12,.25,.38,.51,.64,.77].map((h,i)=><mesh key={h} position={[0,h,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.50+i*.025,.023,5,48]}/><meshStandardMaterial color="#907044"/></mesh>)}<mesh position={[0,.73,0]}><torusGeometry args={[.63,.038,8,48,Math.PI]}/><meshStandardMaterial color="#967146"/></mesh></group>}</group></Center>;
+export const studioFlowers:[FlowerKind,string][]=[['rose','جوري'],['spray-rose','بيبي روز'],['lily','كازابلانكا'],['chrysanthemum','كريز'],['babys-breath','جيبسوفيلا'],['tulip','توليب'],['daisy','ديزي']];
+function Bloom({kind,color}:{kind:FlowerKind;color:string}){
+ const geometry=useMemo(()=>{
+ const pieces:import('three').BufferGeometry[]=[];
+ const add=(geo:import('three').BufferGeometry,x:number,y:number,z:number,rx=0,ry=0,rz=0,sx=1,sy=1,sz=1)=>{geo.applyMatrix4(new Matrix4().compose(new Vector3(x,y,z),new Quaternion().setFromEuler(new Euler(rx,ry,rz)),new Vector3(sx,sy,sz)));pieces.push(geo);};
+ if(kind==='babys-breath'){for(let i=0;i<9;i++){const a=i*2.4;add(new SphereGeometry(.032,10,8),Math.cos(a)*.09,(i%3)*.035,Math.sin(a)*.09);}}
+ else if(kind==='chrysanthemum'||kind==='daisy'){for(let ring=0;ring<(kind==='daisy'?2:4);ring++)for(let j=0;j<(kind==='daisy'?14:19);j++){const t=j/(kind==='daisy'?14:19)*Math.PI*2+ring*.17,r=.07+ring*.045;add(new SphereGeometry(.13-ring*.01,12,8),Math.cos(t)*r,.08-ring*.025,Math.sin(t)*r,0,-t,ring*.06,1,.2,.24);}}
+ else {const petal=new ParametricGeometry((u,v,target)=>{const a=(u-.5)*(kind==='lily'?1:1.65),r=kind==='lily'?.025+.29*v:.025+.16*Math.sin(v*Math.PI*.8);target.set(Math.sin(a)*r,kind==='lily'?.24*Math.sin(v*Math.PI*.7):.28*v,Math.cos(a)*r);},12,12);const rings=kind==='lily'?1:kind==='tulip'?2:4;for(let ring=0;ring<rings;ring++)for(let j=0;j<(kind==='lily'?6:7);j++){const scale=1-ring*.19;add(petal.clone(),0,ring*.02,0,-(kind==='lily'?.15:.38-ring*.16),j*Math.PI*2/(kind==='lily'?6:7)+ring*.47,0,scale,scale,scale);}petal.dispose();}
+ const merged=mergeGeometries(pieces,false)!;pieces.forEach(g=>g.dispose());return merged;
+ },[kind]);
+ useEffect(()=>()=>geometry.dispose(),[geometry]);
+ return <group><mesh geometry={geometry} castShadow><meshStandardMaterial color={kind==='lily'||kind==='babys-breath'?'#fff8e7':color} roughness={.68} side={DoubleSide}/></mesh>{(kind==='chrysanthemum'||kind==='daisy')&&<mesh position={[0,.085,0]} scale={[1,.4,1]}><sphereGeometry args={[.055,16,10]}/><meshStandardMaterial color="#c8a548"/></mesh>}{kind==='lily'&&[0,1,2].map(i=><mesh key={i} position={[(i-1)*.04,.15,.05]} rotation={[.35,0,(i-1)*.3]}><capsuleGeometry args={[.008,.16,4,6]}/><meshStandardMaterial color="#b08e45"/></mesh>)}</group>;
 }
-function SoftFlowers({kind,color}:{kind:FlowerKind;color:string}){
- const petal=useMemo(()=>new ParametricGeometry((u,v,target)=>{const a=(u-.5)*1.35,r=.035+.14*Math.sin(v*Math.PI*.86);target.set(Math.sin(a)*r,.34*v,Math.cos(a)*r);},24,24),[]);
- useEffect(()=>()=>petal.dispose(),[petal]);
- return <group>{Array.from({length:11},(_,i)=>{const a=i*2.4,r=i===0?0:.16+((i%3)*.1),x=Math.cos(a)*r,z=Math.sin(a)*r,h=1.62+(i%4)*.12;return <group key={i} position={[x,0,z]} rotation={[0,a,0]}><mesh position={[0,h/2,0]}><cylinderGeometry args={[.012,.017,h,12]}/><meshStandardMaterial color="#4c7545" roughness={.9}/></mesh><mesh position={[.08,h*.49,0]} rotation={[0,0,-.65]} scale={[.32,1,.08]}><sphereGeometry args={[.23,20,12]}/><meshStandardMaterial color="#648954" roughness={.9}/></mesh>{kind==='tulip'?<group position={[0,h,0]} rotation={[.1,0,.08]}>{Array.from({length:6},(_,j)=><mesh key={j} geometry={petal} rotation={[0,j*Math.PI/3,0]} castShadow><meshStandardMaterial color={color} roughness={.62} side={DoubleSide}/></mesh>)}{Array.from({length:3},(_,j)=><mesh key={j} geometry={petal} rotation={[0,j*Math.PI*2/3+.4,0]} scale={.8}><meshStandardMaterial color={color} roughness={.58} side={DoubleSide}/></mesh>)}</group>:<group position={[0,h,0]} rotation={[.3,0,.2]}>{Array.from({length:15},(_,j)=>{const t=j/15*Math.PI*2;return <mesh key={j} position={[Math.cos(t)*.12,.015,Math.sin(t)*.12]} rotation={[0,-t,0]} scale={[1,.14,.35]}><sphereGeometry args={[.12,18,10]}/><meshStandardMaterial color={color} roughness={.7}/></mesh>})}<mesh position={[0,.025,0]} scale={[1,.42,1]}><sphereGeometry args={[.065,24,16]}/><meshStandardMaterial color="#d7b34b" roughness={.9}/></mesh></group>}</group>})}</group>;
+function Arrangement({kind,color,container}:{kind:FlowerKind;color:string;container:ContainerKind}){
+ const count=kind==='babys-breath'?33:kind==='lily'?9:17;
+ return <Center><group>
+ {Array.from({length:count},(_,i)=>{const a=i*2.39996,r=.48*Math.sqrt(i/count),x=Math.cos(a)*r,z=Math.sin(a)*r,h=1.18+.1*(1-r/.5)+(i%3)*.025;return <group key={i} position={[x,0,z]} rotation={[0,a,0]}><mesh position={[0,(h+1.14)/2,0]}><cylinderGeometry args={[.009,.012,h-1.14,8]}/><meshStandardMaterial color="#557449"/></mesh><group position={[0,h,z*.07]} rotation={[z*.18,0,-x*.18]}>{kind==='spray-rose'?<>{[-1,0,1].map(j=><group key={j} position={[j*.1,Math.abs(j)*-.08,j*.055]} scale={.6}><Bloom kind="rose" color={color}/></group>)}</>:<Bloom kind={kind} color={color}/>}</group></group>;})}
+ {Array.from({length:14},(_,i)=>{const a=i/14*Math.PI*2;return <mesh key={i} position={[Math.cos(a)*.34,1.1+(i%2)*.025,Math.sin(a)*.34]} rotation={[.3,a,Math.cos(a)*.5]} scale={[.32,.09,1]}><sphereGeometry args={[.23,12,8]}/><meshStandardMaterial color={i%2?'#66825b':'#7e946a'} roughness={.9}/></mesh>;})}
+ {container==='vase'&&<group><mesh position={[0,.53,0]}><cylinderGeometry args={[.48,.37,1.06,48]}/><meshStandardMaterial color="#e9e4d9" roughness={.5}/></mesh><mesh position={[0,1.06,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.46,.025,8,48]}/><meshStandardMaterial color="#d3c9b5"/></mesh></group>}
+ {container==='bouquet'&&<group><mesh position={[0,.63,0]} rotation={[0,0,Math.PI]}><coneGeometry args={[.64,1.26,48,1,true]}/><meshStandardMaterial color="#dfc9b8" roughness={.95} side={DoubleSide}/></mesh><mesh position={[0,.37,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.20,.035,8,40]}/><meshStandardMaterial color={color}/></mesh></group>}
+ {container==='box'&&<group><mesh position={[0,.53,0]}><cylinderGeometry args={[.58,.56,1.06,48]}/><meshStandardMaterial color="#e2c8ce" roughness={.8}/></mesh><mesh position={[0,.91,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.58,.025,8,48]}/><meshStandardMaterial color="#b89b6b"/></mesh></group>}
+ {container==='basket'&&<group><mesh position={[0,.5,0]}><cylinderGeometry args={[.63,.45,1,48]}/><meshStandardMaterial color="#b38e60" roughness={1}/></mesh>{Array.from({length:9},(_,i)=><mesh key={i} position={[0,.08+i*.11,0]} rotation={[Math.PI/2,0,0]}><torusGeometry args={[.466+i*.02,.018,6,48]}/><meshStandardMaterial color="#967047"/></mesh>)}<mesh position={[0,.95,-.07]}><torusGeometry args={[.62,.032,8,48,Math.PI]}/><meshStandardMaterial color="#987148"/></mesh></group>}
+ </group></Center>;
 }
-class SceneBoundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return {failed:true};}render(){return this.state.failed?<div className="scene-fallback"><img src="/images/bouquet.jpg" alt="ورد"/><p>المعاينة ثلاثية الأبعاد غير متاحة على هذا الجهاز؛ صور المتاجر والاختيارات متاحة.</p></div>:this.props.children;}}
+class SceneBoundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return {failed:true};}render(){return this.state.failed?<div className="scene-fallback"><img src="/images/bouquet.jpg" alt="ورد"/><p>تقدر تكمل بصور المنتجات؛ المعاينة غير متاحة على هذا الجهاز.</p></div>:this.props.children;}}
 export default function BouquetScene({color='#dca5ac',interactive=false,kind='rose',container='vase'}:{color?:string;interactive?:boolean;kind?:FlowerKind;container?:ContainerKind}){
  const reduced=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
- return <SceneBoundary><Canvas dpr={[1,1.5]} camera={{position:[3.7,2.4,4.7],fov:34}} shadows aria-label="تنسيق ورد ثلاثي الأبعاد، اسحب لتدويره"><ambientLight intensity={1.6}/><directionalLight position={[4,6,4]} intensity={3} color="#fff5e4" castShadow/><directionalLight position={[-3,3,-2]} intensity={1.5} color="#e0e7ff"/><Suspense fallback={null}><Arrangement color={color} kind={kind} container={container}/><ContactShadows position={[0,-1.42,0]} opacity={.25} scale={7} blur={2.5} far={3}/></Suspense><OrbitControls makeDefault enablePan={false} enableZoom={interactive} minDistance={3.8} maxDistance={8} autoRotate={!reduced&&!interactive} autoRotateSpeed={.5} minPolarAngle={.6} maxPolarAngle={1.65}/></Canvas></SceneBoundary>;
+ return <SceneBoundary><Canvas dpr={[1,1.5]} camera={{position:[3.2,2.5,4.2],fov:33}} shadows aria-label="تنسيق ورد ثلاثي الأبعاد، اسحب لتدويره"><ambientLight intensity={1.8}/><directionalLight position={[4,6,4]} intensity={2.5} color="#fff5e4" castShadow/><directionalLight position={[-3,3,-2]} intensity={1} color="#e0e7ff"/><Suspense fallback={null}><Arrangement kind={kind} color={color} container={container}/><ContactShadows position={[0,-.93,0]} opacity={.23} scale={6} blur={2.7} far={3}/></Suspense><OrbitControls makeDefault enablePan={false} enableZoom={interactive} minDistance={3} maxDistance={8} autoRotate={!reduced&&!interactive} autoRotateSpeed={.5} minPolarAngle={.6} maxPolarAngle={1.5}/></Canvas></SceneBoundary>;
 }
