@@ -18,3 +18,6 @@ Expanded catalog: 69 unique source-linked flower records; exact arrangement, bud
 
 ## 2.2.0 — 3 November 2026
 Nine content/domain tests passed. Production TypeScript/Vite build passed. Browser at 390x844: seven flower choices present; studio and card dialog showed no horizontal overflow. Newborn WhatsApp message personalization transferred intact into card editor. Newborn card exported successfully as 1080x1350 PNG and visually reviewed. Adding a newborn idea inserted its title and guidance into plan notes. Procedural petals are merged per flower head to reduce draw calls. Compact stems begin inside the wrapper opening instead of extending through its sides. Android runtime has not been checked on a physical phone for this update.
+
+## 2.3.0 — card customization
+Eleven domain/content tests passed, including bilingual occasion draft coverage and all three export dimensions. Production build passed and compiled version 2.3 was confirmed. Browser at 390x844: English graduation draft with recipient/sender, classic font and geometric corners exported as 1080x720; editor had no horizontal overflow. Arabic newborn draft with modern font, size 60 and double-line border exported as 1080x1080. Both exported images were visually reviewed. Native Android debug build passed; physical device checks remain pending.

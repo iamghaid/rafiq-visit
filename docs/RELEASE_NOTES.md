@@ -1,6 +1,6 @@
-# Rafiq Visit 2.2.0
-- Seven compact illustrative 3D flower types: rose, spray rose, Casablanca lily, chrysanthemum, gypsophila, tulip and daisy; four containers with shortened stems and collar foliage.
-- Writing comes first: 54 Saudi Arabic/formal suggestions across six occasions, three channels and three tones; optional name personalization and direct card transfer.
-- Eight greeting card designs with shared Canvas rendering for preview and exported image.
-- Contextual planning ideas for every occasion; six newborn ideas for parents and child, with optional insertion into plan notes and an independent FNP newborn category link.
-- Nine passing domain/content tests. Android debug APK remains for local demonstrations, not a Play Store release. Physical device validation is still required.
+# Rafiq Visit 2.3.0
+- Card editor: independent decoration, color, font style, text size and line spacing controls.
+- Three export sizes: portrait 1080x1350, square 1080x1080 and landscape gift card 1080x720.
+- Arabic/English card labels, direction and original bilingual writing guidance for all six occasions.
+- Guided draft builder: occasion-specific advice, two opening choices, optional personal line and two closing choices; explicit insertion into the card.
+- Eleven content/domain tests and browser export verification. Android debug APK for local demos, not a Play Store release; physical-device validation remains pending.

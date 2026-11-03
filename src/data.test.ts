@@ -21,3 +21,10 @@ describe('occasion writing and planning',()=>{
  it('keeps baby ideas relevant to both parents and child and all occasion ideas actionable',()=>{expect(occasionIdeas.baby).toHaveLength(6);for(const o of occasions){expect(occasionIdeas[o.id].length).toBeGreaterThanOrEqual(3);expect(occasionIdeas[o.id].every(i=>i.title&&i.note)).toBe(true);}expect(occasionIdeas.baby.some(i=>i.title.includes('للأم'))).toBe(true);});
  it('offers eight distinct exported card designs',()=>{expect(cardDesigns).toHaveLength(8);expect(new Set(cardDesigns.map(d=>d.id)).size).toBe(8);expect(new Set(cardDesigns.map(d=>d.bg)).size).toBe(8);});
 });
+
+import {composeCard,writingGuides} from './cardWriting';
+import {cardFormats} from './cardDesign';
+describe('bilingual card writing',()=>{
+ it('creates a suitable draft for each occasion in Arabic and English with optional personal text',()=>{for(const lang of ['ar','en'] as const)for(const o of occasions){const g=writingGuides[lang][o.id];expect(g.why.length).toBeGreaterThan(30);expect(g.open).toHaveLength(2);expect(g.close).toHaveLength(2);const draft=composeCard(lang,o.id,1,'A personal memory',0);expect(draft).toContain(g.open[1]);expect(draft).toContain('A personal memory');expect(draft).toContain(g.close[0]);expect(composeCard(lang,o.id,0,'',0)).not.toContain('\n\n\n');}});
+ it('defines portrait, square and landscape exports at usable resolution',()=>{expect(cardFormats.map(f=>[f.width,f.height])).toEqual([[1080,1350],[1080,1080],[1080,720]]);});
+});
