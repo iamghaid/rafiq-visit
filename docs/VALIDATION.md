@@ -1,0 +1,13 @@
+# Validation — 3 November 2026
+- TypeScript compilation and Vite production build passed.
+- 3 domain tests passed: zero-budget guidance for all occasions, budget/occasion filtering, complete content and HTTPS outbound links.
+- Chrome viewport review at desktop and 390 x 844 mobile.
+- Created a visit, checked a task, saved and reloaded: the stored visit and 1/5 progress were retained.
+- Loaded and recolored a locally bundled GLB, with render batching from 141 meshes to material groups.
+- Exported an Arabic personalized card as a 1080 x 1350 PNG and visually reviewed it.
+- Production build opened offline after service worker installation: main heading and 3D canvas present. The fix ignores response Vary headers when matching app-owned cached assets.
+- Android debug APK built successfully, package com.rafiq.visit, version 2.0.0 / 20000. Runtime native share, hardware back and install could not be tested because no phone was attached on this date.
+- New private GitHub repository created. Fonts excluded from source redistribution and embedded in compiled CSS on the prepared build machine.
+- First Vercel static deployment became production automatically (Vercel first-project behavior). Final update is staged as a review preview until public-final publication is confirmed.
+
+Limitations: catalog inspiration, approximate budgets, external store discovery only; no purchase or merchant stock API. Data stays in browser/app local storage and is not synchronized. Browser cache deletion removes plans. Store publishing needs independent release signing and Play Console review. No claim of universal device compatibility or store approval.
